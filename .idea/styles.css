@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    padding: 50px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: aqua;
+    padding: 60px;
+}
+
+h1 {
+    margin-bottom: 15px;
+    text-align: center;
+    background-color: darkgoldenrod;
+}
+
+.cards {
+    /* display: flex; */
+    /* TODO: Set up container for cards */
+}
+
+.card {
+    width: 300px;
+    padding: 20px;
+    margin: 15px;
+    border: 5px solid green;
+    background-color: light orange;
+    min-height: 200px
+}
+
+.card h2 {
+    margin: 15px;
+    padding: 5px;
+    border-bottom: 2px solid red;
+    color: purple;
+}
+
+.card p {
+    margin: 10px;
+    line-height: 18px
+}
+
+.card-footer {
+    margin-top: 20px;
+    padding: 10px;
+    border-top: 5px blue;
+    text-align: center;
+}
+
+.button {
+    padding: 10px;
+    margin: 10px;
+    border: 10px darkblue;
+    background-color: ghostwhite;
+    color: saddlebrown;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: deeppink;
+}
+
+/* Special card styles */
+.featured {
+    /* TODO: Add special styling for featured card */
+    /* TODO: Consider different border or background */
+}
